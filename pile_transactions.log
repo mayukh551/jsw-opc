@@ -1,0 +1,72 @@
+2025-12-15 11:45:52 - INFO - Received data: {"pileID": "Pile_S2_80", "close": true, "time": 1764075324000, "key": 0}
+2025-12-15 11:45:52 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S2_80', 'status': 'Completed', 'end_time': 1764075324000}
+2025-12-15 11:45:52 - INFO - Received data: {"pileID": "Pile_S1_76", "new": true, "status": "Running", "time": 1764075324000, "key": 1}
+2025-12-15 11:45:52 - INFO - new_stockpile value ===> {'_id': '693fa798e72fd794816eec0b', 'pile_id': 'Pile_S1_76', 'status': 'Running', 'start_time': 1764075324000}
+2025-12-15 11:45:52 - INFO - Result ===> {"new_stockpile": {"_id": "693fa798e72fd794816eec0b", "pile_id": "Pile_S1_76", "status": "Running", "start_time": 1764075324000}, "close_stockpile": {"pile_id": "Pile_S2_80", "status": "Completed", "end_time": 1764075324000}}
+2025-12-15 11:45:52 - INFO - 
+************************
+
+2025-12-15 11:45:59 - INFO - Received data: {"pileID": "Pile_S1_76", "close": true, "time": 1764401032000, "key": 1}
+2025-12-15 11:45:59 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S1_76', 'status': 'Completed', 'end_time': 1764401032000}
+2025-12-15 11:45:59 - INFO - Received data: {"pileID": "Pile_S2_81", "new": true, "status": "Running", "time": 1764401032000, "key": 2}
+2025-12-15 11:45:59 - INFO - new_stockpile value ===> {'_id': '693fa79f03f0fec93f728091', 'pile_id': 'Pile_S2_81', 'status': 'Running', 'start_time': 1764401032000}
+2025-12-15 11:45:59 - INFO - Result ===> {"new_stockpile": {"_id": "693fa79f03f0fec93f728091", "pile_id": "Pile_S2_81", "status": "Running", "start_time": 1764401032000}, "close_stockpile": {"pile_id": "Pile_S1_76", "status": "Completed", "end_time": 1764401032000}}
+2025-12-15 11:45:59 - INFO - 
+************************
+
+2025-12-15 11:46:02 - INFO - Received data: {"pileID": "Pile_S2_81", "close": true, "time": 1764652380000, "key": 2}
+2025-12-15 11:46:02 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S2_81', 'status': 'Completed', 'end_time': 1764652380000}
+2025-12-15 11:46:02 - INFO - Received data: {"pileID": "Pile_S1_77", "new": true, "status": "Running", "time": 1764652380000, "key": 3}
+2025-12-15 11:46:02 - INFO - new_stockpile value ===> {'_id': '693fa7a2b9e2f5a7ebb4b7cb', 'pile_id': 'Pile_S1_77', 'status': 'Running', 'start_time': 1764652380000}
+2025-12-15 11:46:02 - INFO - Result ===> {"new_stockpile": {"_id": "693fa7a2b9e2f5a7ebb4b7cb", "pile_id": "Pile_S1_77", "status": "Running", "start_time": 1764652380000}, "close_stockpile": {"pile_id": "Pile_S2_81", "status": "Completed", "end_time": 1764652380000}}
+2025-12-15 11:46:02 - INFO - 
+************************
+
+2025-12-15 11:46:05 - INFO - Received data: {"pileID": "Pile_S1_77", "close": true, "time": 1764842276000, "key": 3}
+2025-12-15 11:46:05 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S1_77', 'status': 'Completed', 'end_time': 1764842276000}
+2025-12-15 11:46:05 - INFO - Received data: {"pileID": "Pile_S2_82", "new": true, "status": "Running", "time": 1764842276000, "key": 4}
+2025-12-15 11:46:05 - INFO - new_stockpile value ===> {'_id': '693fa7a54ded0731fd8e3ff4', 'pile_id': 'Pile_S2_82', 'status': 'Running', 'start_time': 1764842276000}
+2025-12-15 11:46:05 - INFO - Result ===> {"new_stockpile": {"_id": "693fa7a54ded0731fd8e3ff4", "pile_id": "Pile_S2_82", "status": "Running", "start_time": 1764842276000}, "close_stockpile": {"pile_id": "Pile_S1_77", "status": "Completed", "end_time": 1764842276000}}
+2025-12-15 11:46:05 - INFO - 
+************************
+
+2025-12-15 11:46:06 - INFO - Received data: {"pileID": "Pile_S2_82", "close": true, "time": 1764912710000, "key": 4}
+2025-12-15 11:46:06 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S2_82', 'status': 'Completed', 'end_time': 1764912710000}
+2025-12-15 11:46:06 - INFO - Received data: {"pileID": "Pile_S1_78", "new": true, "status": "Running", "time": 1764912710000, "key": 5}
+2025-12-15 11:46:06 - INFO - new_stockpile value ===> {'_id': '693fa7a67dd0e69aec104106', 'pile_id': 'Pile_S1_78', 'status': 'Running', 'start_time': 1764912710000}
+2025-12-15 11:46:06 - INFO - Result ===> {"new_stockpile": {"_id": "693fa7a67dd0e69aec104106", "pile_id": "Pile_S1_78", "status": "Running", "start_time": 1764912710000}, "close_stockpile": {"pile_id": "Pile_S2_82", "status": "Completed", "end_time": 1764912710000}}
+2025-12-15 11:46:06 - INFO - 
+************************
+
+2025-12-15 11:46:06 - INFO - Received data: {"pileID": "Pile_S1_78", "close": true, "time": 1764918671000, "key": 5}
+2025-12-15 11:46:06 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S1_78', 'status': 'Completed', 'end_time': 1764918671000}
+2025-12-15 11:46:06 - INFO - Received data: {"pileID": "Pile_S2_83", "new": true, "status": "Running", "time": 1764918671000, "key": 6}
+2025-12-15 11:46:06 - INFO - new_stockpile value ===> {'_id': '693fa7a60916bf84aa1b66c0', 'pile_id': 'Pile_S2_83', 'status': 'Running', 'start_time': 1764918671000}
+2025-12-15 11:46:06 - INFO - Result ===> {"new_stockpile": {"_id": "693fa7a60916bf84aa1b66c0", "pile_id": "Pile_S2_83", "status": "Running", "start_time": 1764918671000}, "close_stockpile": {"pile_id": "Pile_S1_78", "status": "Completed", "end_time": 1764918671000}}
+2025-12-15 11:46:06 - INFO - 
+************************
+
+2025-12-15 11:46:10 - INFO - Received data: {"pileID": "Pile_S2_83", "close": true, "time": 1765113087000, "key": 6}
+2025-12-15 11:46:10 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S2_83', 'status': 'Completed', 'end_time': 1765113087000}
+2025-12-15 11:46:10 - INFO - Received data: {"pileID": "Pile_S1_79", "new": true, "status": "Running", "time": 1765113087000, "key": 7}
+2025-12-15 11:46:10 - INFO - new_stockpile value ===> {'_id': '693fa7aa1a8069c01ee13dcd', 'pile_id': 'Pile_S1_79', 'status': 'Running', 'start_time': 1765113087000}
+2025-12-15 11:46:10 - INFO - Result ===> {"new_stockpile": {"_id": "693fa7aa1a8069c01ee13dcd", "pile_id": "Pile_S1_79", "status": "Running", "start_time": 1765113087000}, "close_stockpile": {"pile_id": "Pile_S2_83", "status": "Completed", "end_time": 1765113087000}}
+2025-12-15 11:46:10 - INFO - 
+************************
+
+2025-12-15 11:46:18 - INFO - Received data: {"pileID": "Pile_S1_79", "close": true, "time": 1765360569000, "key": 7}
+2025-12-15 11:46:18 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S1_79', 'status': 'Completed', 'end_time': 1765360569000}
+2025-12-15 11:46:18 - INFO - Received data: {"pileID": "Pile_S2_84", "new": true, "status": "Running", "time": 1765360569000, "key": 8}
+2025-12-15 11:46:18 - INFO - new_stockpile value ===> {'_id': '693fa7b227a360f53ec8123b', 'pile_id': 'Pile_S2_84', 'status': 'Running', 'start_time': 1765360569000}
+2025-12-15 11:46:18 - INFO - Result ===> {"new_stockpile": {"_id": "693fa7b227a360f53ec8123b", "pile_id": "Pile_S2_84", "status": "Running", "start_time": 1765360569000}, "close_stockpile": {"pile_id": "Pile_S1_79", "status": "Completed", "end_time": 1765360569000}}
+2025-12-15 11:46:18 - INFO - 
+************************
+
+2025-12-15 11:46:26 - INFO - Received data: {"pileID": "Pile_S2_84", "close": true, "time": 1765601332000, "key": 8}
+2025-12-15 11:46:26 - INFO - close_stockpile value ===> {'pile_id': 'Pile_S2_84', 'status': 'Completed', 'end_time': 1765601332000}
+2025-12-15 11:46:26 - INFO - Received data: {"pileID": "Pile_S1_80", "new": true, "status": "Running", "time": 1765601332000, "key": 9}
+2025-12-15 11:46:26 - INFO - new_stockpile value ===> {'_id': '693fa7ba37aa14397ccc3100', 'pile_id': 'Pile_S1_80', 'status': 'Running', 'start_time': 1765601332000}
+2025-12-15 11:46:26 - INFO - Result ===> {"new_stockpile": {"_id": "693fa7ba37aa14397ccc3100", "pile_id": "Pile_S1_80", "status": "Running", "start_time": 1765601332000}, "close_stockpile": {"pile_id": "Pile_S2_84", "status": "Completed", "end_time": 1765601332000}}
+2025-12-15 11:46:26 - INFO - 
+************************
+

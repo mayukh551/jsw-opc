@@ -1,0 +1,11 @@
+device,slave,address,len,tag,datatype,byteorder,fcode,resolution,server,port,lograte
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D0:IO.Signal.Value,2,D0,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D1:IO.Signal.Value,2,D1,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D2:IO.Signal.Value,2,D2,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D3:IO.Signal.Value,2,D3,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D4:IO.Signal.Value,2,D4,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D5:IO.Signal.Value,2,D5,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D6:IO.Signal.Value,2,D6,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D7:IO.Signal.Value,2,D7,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D8:IO.Signal.Value,2,D8,,,,3,ABB.AfwOpcDaSurrogate.1,,300
+ABBLSCRSHR_A1,,[DIRECT][Control Structure]Root.Test.D9:IO.Signal.Value,2,D9,,,,3,ABB.AfwOpcDaSurrogate.1,,300

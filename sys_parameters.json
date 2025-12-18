@@ -1,0 +1,28 @@
+{
+    "mqtt" : {
+        "host": "hap.faclon.com",
+        "port" : 1883,
+        "username" : "fapr22",
+        "password": "applepie",
+        "subTopics": ["devicesOut/APRCO_T1/autocmd"],
+        "qos": 0,
+        "keepalive" : 60,
+        "clientId": ""  
+    },
+    "http" :    {
+        "host": "http://localhost",
+        "port": 8001,
+        "method" : "POST",
+        "path" : "/",
+        "headers" : { "Content-Type" : "application/json"}
+    },
+    "opcServer" : "172.16.4.12",
+    "interPollDelay" : 100,
+    "modbusTimeout" : 1000,
+    "connectRetryCount" : 3,
+    "pollRetryCount" : 3,
+    "connectRetryTime" : 30000,
+    "pollConnectionType" : "persist",
+    "modbusType" : "tcp",
+    "posting" : "http" 
+}

@@ -1,0 +1,12 @@
+bson==0.5.10
+certifi==2024.8.30
+charset-normalizer==3.3.2
+idna==3.8
+OpenOPC-DA==1.5.0
+paho-mqtt==2.1.0
+Pyro5==5.15
+python-dateutil==2.9.0.post0
+requests==2.32.3
+serpent==1.41
+six==1.17.0
+urllib3==2.2.2
